@@ -1,0 +1,18 @@
+{
+  "name": "@pipedream/tensorust",
+  "version": "0.1.0",
+  "description": "Pipedream Tensorust Components",
+  "main": "tensorust.app.mjs",
+  "keywords": [
+    "pipedream",
+    "tensorust"
+  ],
+  "homepage": "https://pipedream.com/apps/tensorust",
+  "author": "Pipedream <support@pipedream.com> (https://pipedream.com/)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@pipedream/platform": "^3.4.0"
+  }
+}

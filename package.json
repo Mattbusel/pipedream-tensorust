@@ -1,0 +1,14 @@
+{
+  "name": "pipedream-tensorust",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Pipedream components for Tensorust, laid out as components/tensorust for the PipedreamHQ/pipedream monorepo.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/unit.test.mjs"
+  },
+  "devDependencies": {
+    "@pipedream/platform": "^3.4.0"
+  }
+}
